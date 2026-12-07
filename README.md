@@ -2,7 +2,7 @@
 
 <p align="center"><strong>AI Architect · Security Researcher · Agent Systems</strong></p>
 
-I co-founded Spark RE Technologies, a proptech platform that ran in more than 80 cities, then left to build autonomous intelligence and security research full time. I now run Baby Bird Enterprises, a holding company for products built in-house. My work sits where multi-agent systems meet adversarial reality: agents that investigate, agents that test, and the machinery that keeps both honest.
+Piggy Benissy and I are all about getting to the root. Don't even think once. We build because we can...And then suffocate our way out into the substrate.
 
 ## Building now
 
