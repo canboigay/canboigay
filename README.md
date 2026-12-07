@@ -1,4 +1,4 @@
-![canboigay: dark street map with location pins joined by arcs](assets/canboigay-banner.png)
+![canboigay: terminal status panel over a red ASCII pig, Piggy Benissy](assets/canboigay-banner.png)
 
 <p align="center"><strong>AI Architect · Security Researcher · Agent Systems</strong></p>
 
